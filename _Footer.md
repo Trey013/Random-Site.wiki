@@ -1,1 +1,1 @@
-__### Thank you for visiting my site. If you have any comments, questions, or concerns please feel free to contact me and I will respond as quickly as I can. :)
+Thank you for visiting my site. If you have any comments, questions, or concerns please feel free to contact me and I will respond as quickly as I can. :)
